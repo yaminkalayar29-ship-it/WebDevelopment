@@ -1,0 +1,11 @@
+.box>h2{
+    color: aquamarine;
+}
+
+.child>h2{
+    color: cyan;
+}
+
+.grand-child>h2{
+    color: cornflowerblue;
+}

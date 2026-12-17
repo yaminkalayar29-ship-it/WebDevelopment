@@ -1,0 +1,26 @@
+a{
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+a[href="http://google.com"] {
+    color: cornflowerblue;
+}
+
+a[href="http: //facebook.com"] {
+    color: rgb(237, 100, 157);
+}
+
+input{
+    padding: 10px;
+}
+  
+
+
+input[type=text] {
+   background: cyan;
+}
+
+input[type=email] {
+    background:azure;
+}

@@ -1,0 +1,21 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background: cyan;
+  display: grid;
+  grid-template-columns: 100px repeat(10, 1fr) 100px;
+  grid-template-rows: 100px 1fr 100px;
+  grid-gap: 4px;
+}
+
+.item {
+  background: red;
+  display: grid;
+  place-items: center;
+}

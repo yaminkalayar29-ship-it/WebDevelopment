@@ -1,0 +1,20 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+nav {
+  height: 100px;
+  background: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  justify-content: space-between;
+}
+
+.nav-links,
+.social-links {
+  display: flex;
+  gap: 15px;
+}

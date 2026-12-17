@@ -1,0 +1,14 @@
+.first{
+    font-weight: bold;
+    text-align: center;
+}
+
+.first+li{
+color: aqua;
+font-weight: bold;
+}
+
+.first~li{
+    background: blue;
+    margin-bottom: 2px;
+}

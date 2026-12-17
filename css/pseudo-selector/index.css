@@ -1,0 +1,83 @@
+h3{
+    width: 300px;
+    text-align: center;
+    background:cyan;
+    padding: 10px;
+    transition: 0.5s;
+}
+
+h3:hover {
+    background:khaki;
+    border-radius: 6px;
+    color:chartreuse;
+}
+
+a{
+    text-decoration: none;
+    transition: 0.4s;
+    
+}
+
+a:hover{
+    background: cornflowerblue;
+   font-size: 20px;
+   text-decoration: underline;
+}
+
+a:visited{
+    color:black;
+}
+
+input[type=text]:active {
+    background-color: darkred;
+}
+
+input[type=email]:focus{
+    background-color: cyan;
+}
+
+.app :first-child{
+    background:burlywood;
+}
+
+.app :last-child{
+    background: darksalmon;
+}
+
+.app :nth-child(3) {
+    background: aqua;
+}
+
+.app :nth-child(even) {
+    background: cadetblue;
+}
+
+.app :nth-child(odd) {
+    text-align: center;
+}
+.app p::before {
+    content:"𐔌՞. .՞𐦯" ;
+}
+.app p::after {
+    content: "𐔌՞. .՞𐦯";
+}
+
+h1{
+    background: aqua;
+    width: 300px;
+    text-align: center;
+    color: antiquewhite;
+
+}
+
+h1::before{
+    content: "HTML";
+    background: crimson;
+    display: block;
+}
+
+h1::after {
+    content: "JS";
+    background:hotpink;
+    display: block;
+}
